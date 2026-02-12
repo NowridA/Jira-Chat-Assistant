@@ -1,0 +1,17 @@
+# Web server
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Jira
+atlassian-python-api==3.41.6
+requests==2.32.3
+
+# Vector store & embeddings (semantic search)
+chromadb==0.5.23
+sentence-transformers==3.3.1
+
+# LLM
+openai==1.57.2
+
+# Config
+python-dotenv==1.0.1
